@@ -1,0 +1,21 @@
+{
+  "name": "@repo/db",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "build": "tsc -b",
+  "seed:office": "node ./src/seed_office_map.js",
+  "seed:avatars": "node ./src/seed_avatars.js"
+  },
+  "exports":{
+    "./client":"./src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.0.1",
+    "prisma": "^6.0.1"
+  }
+}
